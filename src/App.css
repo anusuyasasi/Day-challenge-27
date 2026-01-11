@@ -1,0 +1,87 @@
+.container {
+  background: white;
+  padding: 30px 35px;
+  width: 360px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+.title {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.input-box {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.input-box label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btn {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.calculate {
+  background: linear-gradient(135deg, #56ab2f, #a8e063);
+  color: #fff;
+}
+
+.reset {
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  color: #fff;
+}
+
+.result {
+  margin-top: 20px;
+}
+
+.status {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.status.Underweight {
+  color: #ff9800;
+}
+
+.status.Normal-weight {
+  color: #4caf50;
+}
+
+.status.Overweight {
+  color: #ff5722;
+}
+
+.status.Obese {
+  color: #f44336;
+}
